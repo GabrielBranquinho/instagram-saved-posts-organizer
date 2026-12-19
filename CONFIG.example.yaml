@@ -1,0 +1,22 @@
+# Copy to your private configuration and replace every <...> placeholder.
+# Copie para sua configuração privada e troque cada placeholder <...>.
+owner:
+  goal: "<goal / objetivo>"
+  language: "<en or pt-BR>"
+approval:
+  spend_any_amount: owner_decision
+  commercial_or_sensitive: owner_decision
+  publish_or_send_in_owner_name: exact_item_approval
+  delete_or_cancel: exact_item_approval
+state:
+  ledger_path: "<private ledger path>"
+  verify_by_reading_back: true
+  declare_not_checked: true
+method:
+  collections: "[<theme 1>, <theme 2>]  # each with a written criterion before anything moves"
+  review_collection: "revisar  # ambiguous posts wait here for the owner decision"
+  remove_from_saved_after_classifying: "false  # removal only on the owner express order"
+  account_type: "<personal | brand>  # and who logs in when the API cannot reach"
+  collection_route: "official API first, then owner logged-in access  # no unofficial automation promised"
+  ambiguous_post_rule: "review collection with reason  # never classify by guess"
+  credential_reference: "<vault reference only>  # never a password value in any file"
